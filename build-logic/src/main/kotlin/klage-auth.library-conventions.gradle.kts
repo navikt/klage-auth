@@ -16,7 +16,7 @@ plugins {
 val ktlintVersion = "1.8.0"
 
 // Must follow the Spring Boot version the consuming apps use.
-val springBootVersion = "4.1.2"
+val springBootVersion = "4.2.1"
 
 group = "no.nav.klage"
 version = providers.gradleProperty("version").getOrElse("local-build")
