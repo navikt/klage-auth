@@ -26,6 +26,9 @@ performance:
 potential-bugs:
   active: false
 
+standard-library:
+  active: false
+
 style:
   active: false
 
@@ -50,10 +53,6 @@ complexity:
   MethodOverloading:
     active: false
   NestedBlockDepth:
-    active: false
-  NestedScopeFunctions:
-    active: false
-  ReplaceSafeCallChainWithRun:
     active: false
   StringLiteralDuplication:
     active: false
