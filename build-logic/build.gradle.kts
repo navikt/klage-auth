@@ -9,7 +9,7 @@ kotlin {
 // Plugin versions for the whole build. The modules apply the plugins by id only.
 val kotlinVersion = "2.4.20"
 val ktlintPluginVersion = "14.2.0"
-val detektPluginVersion = "2.0.0-alpha.6"
+val detektPluginVersion = "2.0.0-alpha.8"
 
 dependencies {
     implementation(plugin(id = "org.jetbrains.kotlin.jvm", version = kotlinVersion))
