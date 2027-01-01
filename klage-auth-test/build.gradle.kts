@@ -2,7 +2,7 @@ plugins {
     id("klage-auth.spring-test-conventions")
 }
 
-val mockOauth2ServerVersion = "8.1.0"
+val mockOauth2ServerVersion = "8.1.1"
 
 dependencies {
     api(project(":klage-auth"))
